@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+  <path
+      android:fillColor="#FF1C1C22"
+      android:pathData="M0,0h120v120H0z"/>
+  <!-- Bonfire / Darksign representation -->
+  <path
+      android:fillColor="#FFE53935"
+      android:pathData="M60,25 C45,25 35,40 35,60 C35,80 45,95 60,95 C75,95 85,80 85,60 C85,40 75,25 60,25 Z M60,83 C48,83 43,72 43,60 C43,48 48,37 60,37 C72,37 77,48 77,60 C77,72 72,83 60,83 Z"/>
+  <path
+      android:fillColor="#FFE5A93B"
+      android:pathData="M60,40 L65,55 L55,68 L68,60 L60,80 L52,65 Z"/>
+</vector>

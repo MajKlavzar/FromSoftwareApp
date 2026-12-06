@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+  <path
+      android:fillColor="#FF181820"
+      android:pathData="M0,0h120v120H0z"/>
+  <!-- Caryll Rune Hunter symbol -->
+  <path
+      android:strokeColor="#FFC62828"
+      android:strokeWidth="4"
+      android:fillColor="#00000000"
+      android:pathData="M60,15 L60,105 M35,35 L60,60 L85,35 M30,85 L60,60 L90,85"/>
+</vector>

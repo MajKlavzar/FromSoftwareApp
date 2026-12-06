@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+  <path
+      android:fillColor="#FF22222C"
+      android:pathData="M0,0h120v120H0z"/>
+  <!-- Elden Ring symbol representation -->
+  <path
+      android:strokeColor="#FFE5A93B"
+      android:strokeWidth="3"
+      android:fillColor="#00000000"
+      android:pathData="M60,30 A25,25 0 1,0 60,80 A25,25 0 1,0 60,30 Z"/>
+  <path
+      android:strokeColor="#FFE5A93B"
+      android:strokeWidth="3"
+      android:fillColor="#00000000"
+      android:pathData="M40,45 A25,25 0 1,0 40,95 A25,25 0 1,0 40,45 Z"/>
+  <path
+      android:strokeColor="#FFE5A93B"
+      android:strokeWidth="3"
+      android:fillColor="#00000000"
+      android:pathData="M80,45 A25,25 0 1,0 80,95 A25,25 0 1,0 80,45 Z"/>
+  <path
+      android:strokeColor="#FFFFB74D"
+      android:strokeWidth="2"
+      android:pathData="M60,15 L60,105 M15,60 L105,60"/>
+</vector>

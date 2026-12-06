@@ -1,0 +1,123 @@
+<resources>
+    <string name="app_name">FromSoftware Archive</string>
+    <string name="app_subtitle">Souls Series Showcase &amp; Knowledge Base</string>
+    <string name="title_home">Souls Archive</string>
+
+    <!-- Tabs & Navigation -->
+    <string name="tab_home">Home</string>
+    <string name="tab_games">Games</string>
+    <string name="tab_bosses">Bosses</string>
+    <string name="tab_weapons">Weapons &amp; Items</string>
+    <string name="tab_favorites">Favorites</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_games">Games</string>
+    <string name="menu_bosses">Bosses</string>
+    <string name="menu_weapons">Weapons &amp; Items</string>
+    <string name="menu_favorites">Favorites</string>
+    <string name="menu_group_app">App Options</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_share_app">Share App</string>
+    <string name="menu_about">About App</string>
+
+    <!-- Options Menu -->
+    <string name="menu_search">Search</string>
+    <string name="menu_toggle_view">Toggle List/Grid</string>
+    <string name="menu_add">Add Item</string>
+    <string name="menu_sort">Sort By</string>
+    <string name="menu_sort_title_asc">Title (A-Z)</string>
+    <string name="menu_sort_title_desc">Title (Z-A)</string>
+    <string name="menu_sort_rating">Rating (High to Low)</string>
+    <string name="menu_filter">Filter</string>
+    <string name="menu_filter_all">All Items</string>
+    <string name="menu_filter_favorites">Favorites Only</string>
+
+    <!-- Context Menu -->
+    <string name="menu_edit">Edit</string>
+    <string name="menu_share">Share</string>
+    <string name="menu_delete">Delete</string>
+    <string name="menu_favorite">Favorite</string>
+    <string name="menu_copy">Copy Title &amp; Desc</string>
+
+    <!-- Form Activity -->
+    <string name="title_add_item">Add New Item</string>
+    <string name="title_edit_item">Edit Item</string>
+    <string name="hint_item_title">Title (e.g. Elden Ring)</string>
+    <string name="hint_item_subtitle">Subtitle / Platform (e.g. Action RPG)</string>
+    <string name="hint_item_short_desc">Short Description</string>
+    <string name="hint_item_detailed_desc">Detailed Lore &amp; Description</string>
+    <string name="label_category">Category</string>
+    <string name="label_rating">Difficulty / Rating (1 to 5 Stars)</string>
+    <string name="label_favorite">Add to Favorites</string>
+    <string name="label_image">Preset Icon</string>
+    <string name="btn_save">Save Item</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="error_required_fields">Please complete all required fields!</string>
+
+    <!-- Dialogs & Feedback -->
+    <string name="dialog_delete_title">Delete Item</string>
+    <string name="dialog_delete_msg">Are you sure you want to delete \'%1$s\'? This action cannot be undone.</string>
+    <string name="btn_delete">Delete</string>
+    <string name="msg_item_saved">Item saved successfully</string>
+    <string name="msg_item_updated">Item updated successfully</string>
+    <string name="msg_item_deleted">Item deleted</string>
+    <string name="msg_added_favorites">Added to Favorites</string>
+    <string name="msg_removed_favorites">Removed from Favorites</string>
+    <string name="msg_copied_clipboard">Copied title &amp; description to clipboard</string>
+    <string name="msg_share_app_text">Check out Souls Series Archive - the ultimate FromSoftware companion app!</string>
+    <string name="msg_share_title">Share Item via</string>
+    <string name="search_hint">Search title or description...</string>
+
+    <!-- Home Content -->
+    <string name="featured_carousel_title">Featured Entries</string>
+    <string name="home_intro_title">Welcome to Souls Archive</string>
+    <string name="home_intro_desc">Explore the dark, challenging, and intricate worlds created by FromSoftware. Browse iconic games, terrifying bosses, and legendary weaponry from Demon\'s Souls, Dark Souls, Bloodborne, Sekiro, and Elden Ring.</string>
+    <string name="btn_explore_games">Explore Games</string>
+    <string name="btn_explore_bosses">Explore Bosses</string>
+    <string name="btn_explore_weapons">Explore Weapons</string>
+
+    <!-- Settings Screen -->
+    <string name="title_settings">Settings</string>
+    <string name="pref_theme_title">App Theme</string>
+    <string name="pref_theme_summary">Choose visual appearance mode</string>
+    <string name="theme_dark">Dark Mode (Default)</string>
+    <string name="theme_light">Light Mode</string>
+    <string name="theme_system">System Default</string>
+
+    <string name="pref_font_title">Text Size</string>
+    <string name="pref_font_summary">Adjust text scale across screens</string>
+    <string name="font_small">Small</string>
+    <string name="font_medium">Medium (Default)</string>
+    <string name="font_large">Large</string>
+
+    <string name="pref_view_title">Default Display Mode</string>
+    <string name="pref_view_summary">Toggle between List and Grid layout</string>
+    <string name="view_list">List View</string>
+    <string name="view_grid">Grid View</string>
+
+    <!-- About Dialog -->
+    <string name="title_about">About Souls Archive</string>
+    <string name="about_app_name">FromSoftware Souls Archive</string>
+    <string name="about_version">Version 1.0.0</string>
+    <string name="about_author">Developed for Android Showcase</string>
+    <string name="about_description">An Android application showcasing Material design, Navigation Drawer, ViewPager2 lateral navigation, Context &amp; Options Menus, RecyclerView List/Grid switching, and Room database persistence for FromSoftware titles.</string>
+
+    <!-- Categories -->
+    <string name="category_games">Games</string>
+    <string name="category_bosses">Bosses</string>
+    <string name="category_weapons">Weapons &amp; Items</string>
+    <string name="label_explore_categories">Explore Categories</string>
+    <string name="star_1">1 ★</string>
+    <string name="star_2">2 ★</string>
+    <string name="star_3">3 ★</string>
+    <string name="star_4">4 ★</string>
+    <string name="star_5">5 ★</string>
+
+    <!-- Additional Detail Labels -->
+    <string name="label_release_year">Release / Origin</string>
+    <string name="label_lore">Lore &amp; Overview</string>
+    <string name="label_details">Additional Information</string>
+    <string name="btn_back">Back</string>
+    <string name="empty_favorites">No favorite items added yet!</string>
+    <string name="empty_category">No items found in this category.</string>
+</resources>

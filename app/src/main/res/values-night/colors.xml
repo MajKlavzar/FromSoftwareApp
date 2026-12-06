@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Modern Minimalist Souls Dark Palette -->
+    <color name="dark_background">#121214</color>
+    <color name="dark_surface">#1C1C22</color>
+    <color name="dark_surface_variant">#282832</color>
+    <color name="dark_card_bg">#22222C</color>
+
+    <color name="gold_primary">#E5A93B</color>
+    <color name="gold_secondary">#D4AF37</color>
+    <color name="gold_accent">#FFB74D</color>
+
+    <color name="text_primary">#F0F0F5</color>
+    <color name="text_secondary">#9E9EA6</color>
+    <color name="text_tertiary">#6E6E78</color>
+
+    <color name="badge_game">#3D5AFE</color>
+    <color name="badge_boss">#E53935</color>
+    <color name="badge_weapon">#00E676</color>
+    <color name="favorite_heart">#FF4081</color>
+
+    <color name="divider_color">#2E2E3A</color>
+</resources>
