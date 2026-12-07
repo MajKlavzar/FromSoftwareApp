@@ -53,11 +53,6 @@ com.example.fromsoftware
 
 ## 🚀 Getting Started
 
-### Prerequisites
-- **Android Studio**: Ladybug / 2024.x or newer recommended
-- **JDK**: Java 11 or higher
-- **Android SDK**: API Level 34+
-
 ### Build & Run
 1. Clone the repository:
    ```bash
