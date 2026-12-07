@@ -25,24 +25,6 @@ An Android application designed for fans of **FromSoftware** titles (*Elden Ring
   - Adjustable font sizes (Small, Medium, Large).
   - Saved preferences managed via `SharedPreferences`.
 
----
-
-## 🛠️ Architecture & Tech Stack
-
-- **Language**: Java 11
-- **Min SDK**: 24 (Android 7.0 Nougat)
-- **Target SDK**: 37 (Android 15+)
-- **UI Architecture**:
-  - `Material Design 3` (MD3) components & themes
-  - `NavigationDrawer` (`DrawerLayout` + `NavigationView`)
-  - `TabLayout` + `ViewPager2` with `TabLayoutMediator`
-  - `RecyclerView` with `GridLayoutManager` & `LinearLayoutManager`
-- **Database & Persistence**:
-  - **Room Database** (`AppDatabase`, `ItemDao`, `ItemEntity`) for local offline storage and pre-populated initial lore database.
-  - **SharedPreferences** (`PreferenceManager`) for theme preferences, layout mode, and font settings.
-
----
-
 ## 📁 Project Structure
 
 ```text
